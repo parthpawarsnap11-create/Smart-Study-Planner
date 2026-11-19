@@ -1,0 +1,68 @@
+�
+�
+ Project Proposal – Smart Study Planner 
+Goal 
+The goal of this project is to create a Smart Study Planner that helps students organize their 
+study schedule in a structured and efficient way. 
+Helps students balance time between multiple subjects and assignments. 
+Reduces stress by auto-generating personalized timetables based on syllabus and deadlines. 
+Encourages consistent learning habits and better exam preparation. 
+Aims to build a simple, user-friendly tool (digital or manual) that supports productivity and focus. 
+The Why 
+Students often face challenges like poor time management, procrastination, and lack of focus 
+due to unplanned study schedules. 
+Many students waste time deciding what to study next, leading to reduced efficiency. 
+The increasing academic workload and distractions make it harder to stay consistent. 
+There is a need for an easy-to-use system that plans studies automatically and adjusts 
+dynamically. 
+This project is important now because structured self-learning has become essential, especially 
+in online and hybrid education systems. 
+A Smart Study Planner ensures that every student can have a clear roadmap toward their 
+learning goals. 
+The Proposed Solution 
+The proposed solution is to design a Smart Study Planner that automatically organizes and 
+optimizes study schedules based on student inputs. 
+The system will take the following inputs: 
+Subjects or topics to study 
+Available study hours per day 
+Exam or deadline dates 
+Preferred break intervals 
+It will generate a personalized daily/weekly plan, highlighting priority subjects and topics. 
+Features may include: 
+Smart rescheduling if a session is missed 
+Daily progress tracking 
+Notifications or reminders 
+Summary reports at the end of each week 
+The planner could later be enhanced with AI-based recommendations to suggest study hours or 
+revision frequency. 
+Project Plan & Timeline 
+Phase Timeline 
+Activities 
+Phase 1: Research & Concept Design 
+Oct 15 – Oct 25 Research on existing planners,  
+finalize main features and UI ideas. 
+Phase 2: Development  
+Oct 26 – Nov 10  
+Create simple structure (manual or prototype) for generating schedules. 
+Phase 3: Testing & Improvements  
+Nov 11 – Nov 30  
+Test the planner with different inputs, improve flexibility and ease of use. 
+Phase 4: Finalization & Documentation  
+Dec 1 – Dec 10  
+Prepare project report, add charts/graphs showing time management results. 
+Phase 5: Submission  
+Dec 15 
+Final presentation and submission. 
+Team & Responsibilities 
+Since this is an individual project, all work will be handled by: 
+Parth N Pawar 
+Responsibilities include: 
+Research and idea development 
+Creating the study planning logic 
+Testing and analyzing planner performance 
+Preparing final documentation and presentation 
+Expected Outcomes 
+Students gain better control over their study time. 
+Reduced stress and procrastination through structured plans. 
+Improved academic results due to consistent learning. 
+Can be extended into a mobile/web app in the future. 
